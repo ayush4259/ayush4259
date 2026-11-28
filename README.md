@@ -1,4 +1,4 @@
-![Ayush Srivastava — Developer Profile](assets/profile-banner.svg)
+![Ayush Srivastava — Dev Engineer](assets/profile-banner.svg)
 
 <div align="center">
 
