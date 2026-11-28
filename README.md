@@ -46,7 +46,7 @@ A pet-care web experience with wellness information and interactive sections.
 
 **Focus:** Frontend · UI · Web experience
 
-[OPEN PROJECT ↗](https://github.com/ayush4259/Pet.Wellness.AI)
+[OPEN REPO↗](https://github.com/ayush4259/Pet.Wellness.AI)
 
 </td>
 <td width="50%" valign="top">
@@ -57,7 +57,7 @@ A virtual wellbeing platform prototype with mood tools, guided breathing, and a 
 
 **Focus:** Web app · Wellbeing · Python chatbot
 
-[OPEN PROJECT ↗](https://github.com/ayush4259/V.M.Health)
+[OPEN REPO↗](https://github.com/ayush4259/V.M.Health)
 
 </td>
 </tr>
