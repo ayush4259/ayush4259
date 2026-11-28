@@ -43,44 +43,36 @@ I build web projects, explore practical software concepts, and improve through i
 
 </div>
 
-<sub>Technologies listed reflect tools and languages used or explored across my learning and project work; they are not a claim of equal proficiency in every area.</sub>
+<sub>Technologies listed reflect tools and languages used or explored across my learning and project work.</sub>
 
-## FEATURED PROJECTS
+## Active Build
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🐾 Pet Wellness AI
+### 01 — 🐾 PET WELLNESS AI
 
 <img src="https://raw.githubusercontent.com/ayush4259/Pet.Wellness.AI/main/Pet.Wellness.AI/Shots/Screenshot%202024-11-16%20041223.png" alt="Pet Wellness AI website preview" width="100%">
 
-A multi-page pet-care website prototype covering nutrition, wellness information, tracking interfaces, and care resources.
+A pet-care web experience with wellness information and interactive sections.
 
-**IMPLEMENTATION**  
-HTML · CSS · JavaScript
+**STACK** · HTML · CSS · JavaScript
 
-**ENGINEERING NOTES**  
-Front-end prototype; account and donation screens are interface demonstrations, not production services.
-
-[**VIEW SOURCE CODE ↗**](https://github.com/ayush4259/Pet.Wellness.AI)
+[**OPEN REPO ↗**](https://github.com/ayush4259/Pet.Wellness.AI)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 V.M. Health
+### 02 — 🧠 V.M.HEALTH
 
 <img src="https://raw.githubusercontent.com/ayush4259/V.M.Health/main/Shots/version1.0/Homepage%20preview%20v1.0.png" alt="V.M.Health homepage preview" width="100%">
 
-A digital wellbeing prototype with mood tracking, guided breathing, self-help resources, and a separately run Q&A chatbot.
+A virtual wellbeing platform prototype with mood tools, guided breathing, and a separate chatbot component.
 
-**IMPLEMENTATION**  
-HTML · CSS · JavaScript · Python · Streamlit
+**STACK** · HTML · CSS · JavaScript · Python
 
-**ENGINEERING NOTES**  
-Mood entries use browser localStorage. The chatbot is a separate prototype; the project is not a production healthcare service.
-
-[**VIEW SOURCE CODE ↗**](https://github.com/ayush4259/V.M.Health)
+[**OPEN REPO ↗**](https://github.com/ayush4259/V.M.Health)
 
 </td>
 </tr>
@@ -89,12 +81,12 @@ Mood entries use browser localStorage. The chatbot is a separate prototype; the 
 ## ENGINEERING FOCUS
 
 - **Problem solving** — Break requirements into smaller tasks and implement practical solutions.
-- **Code quality** — Prefer readable structure, meaningful names, reusable components, and clear documentation.
-- **Backend development** — Strengthen REST API design, server-side logic, and database integration.
-- **Reliability** — Test key user flows, validate inputs, handle errors, and debug systematically.
-- **Web standards** — Build responsive, accessible interfaces that work across screen sizes.
-- **Security** — Keep credentials out of source control and follow safer configuration practices.
-- **Delivery** — Learn version control workflows, deployment, and maintainable project setup.
+- **Code quality** — Write readable, reusable code with clear documentation.
+- **Backend development** — Improve REST APIs, server-side logic, and database integration.
+- **Testing** — Validate user flows, handle errors, and debug systematically.
+- **Web standards** — Build responsive and accessible interfaces.
+- **Security** — Keep credentials out of source control and use safer configuration practices.
+- **Deployment** — Learn reliable version control and deployment workflows.
 
 ## CONNECT
 
