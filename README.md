@@ -15,13 +15,13 @@
 
 ---
 
-## // SYSTEM PROFILE
+## SYSTEM PROFILE
 
 - **Current mode:** MCA student · SRMU Lucknow
 - **Focus:** Web development, software engineering, AI
 - **Approach:** Learn fast. Build useful. Iterate.
 
-## // TECH STACK
+## TECH STACK
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -34,13 +34,13 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-## // SELECTED BUILDS
+## SELECTED BUILDS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / PET WELLNESS AI
+### 🐾 PET WELLNESS AI
 
 A pet-care web experience with wellness information and interactive sections.
 
@@ -51,7 +51,7 @@ A pet-care web experience with wellness information and interactive sections.
 </td>
 <td width="50%" valign="top">
 
-### 02 / V.M.HEALTH
+### ⛨ V.M.HEALTH
 
 A virtual wellbeing platform prototype with mood tools, guided breathing, and a separate chatbot component.
 
@@ -63,7 +63,7 @@ A virtual wellbeing platform prototype with mood tools, guided breathing, and a 
 </tr>
 </table>
 
-## // GITHUB TELEMETRY
+## GITHUB TELEMETRY
 
 <div align="center">
 
