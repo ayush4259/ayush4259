@@ -79,6 +79,6 @@ A virtual wellbeing platform prototype with mood tools, guided breathing, and a 
 
 **[GITHUB](https://github.com/ayush4259)  /  [LINKEDIN](https://www.linkedin.com/in/ayush-srivastava-tech)**
 
-<sub>BUILD MODE: ACTIVE · ALWAYS LEARNING</sub>
+<sub>BUILD MODE:BUILD · LEARN · REPEAT /sub>
 
 </div>
