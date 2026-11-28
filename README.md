@@ -56,7 +56,7 @@ A digital wellbeing platform with interactive support tools, mood tracking and a
 ## 🤝 Connect With Me
 
 - GitHub: [@ayush4259](https://github.com/ayush4259)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: www.linkedin.com/in/ayush-srivastava-tech
 
 ---
 
